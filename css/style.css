@@ -415,3 +415,62 @@ header .hyu-slogan-logo {
   max-height: 44px !important;
   object-fit: contain !important;
 }
+
+/* 학과 내부 탭 메뉴 (학과 소개 / 이수과목 / 교내 연구실) */
+.sub-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  background: #FFFFFF;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+}
+
+.sub-tabs a {
+  flex: 1 1 140px;
+  text-align: center;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #0E4A84;
+  background-color: #F1F5F9;
+  transition: all 0.2s ease;
+}
+
+.sub-tabs a:hover,
+.sub-tabs a.active {
+  background-color: #0E4A84;
+  color: #FFFFFF;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-radius: 20px;
+  background-color: #E0F2FE;
+  color: #0E4A84;
+  margin: 3px 4px 3px 0;
+}
+
+.badge.mint {
+  background-color: #DCFCE7;
+  color: #166534;
+}
+
+.lab-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #0E4A84;
+  color: #FFFFFF !important;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}

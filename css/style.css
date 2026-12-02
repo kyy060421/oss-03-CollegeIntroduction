@@ -474,3 +474,130 @@ header .hyu-slogan-logo {
   font-weight: 700;
   text-decoration: none;
 }
+/* 현재 위치 표시 (홈 > 학부 소개 > 현재 페이지) */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  background-color: #FFFFFF;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+  border-left: 4px solid #0E4A84;
+  font-size: 0.9rem;
+  color: #64748B;
+}
+
+.breadcrumb a {
+  color: #0E4A84;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb span.current {
+  color: #1D2475;
+  font-weight: 800;
+}
+
+/* 상단 nav 현재 페이지 하이라이트 */
+nav a.nav-active {
+  background-color: #FFFFFF;
+  color: #0E4A84;
+}
+
+/* 학과 내부 전환 탭 (① 학부·전공 & 연구실 / ② 학년별 전체 이수과목) */
+.sub-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  background: #FFFFFF;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+}
+
+.sub-tabs a {
+  flex: 1 1 160px;
+  text-align: center;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #0E4A84;
+  background-color: #F1F5F9;
+  transition: all 0.2s ease;
+}
+
+.sub-tabs a:hover,
+.sub-tabs a.active {
+  background-color: #0E4A84;
+  color: #FFFFFF;
+}
+
+/* 과하지 않고 단정한 학부 맞춤 SVG 일러스트 헤더 */
+.dept-visual {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
+  border: 1px solid #DBEAFE;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.dept-visual svg {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.dept-visual .visual-tag {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #0E4A84;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* 전공 알약 배지 및 이동 버튼 */
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-radius: 20px;
+  background-color: #E0F2FE;
+  color: #0E4A84;
+  margin: 4px 6px 4px 0;
+}
+
+.badge.mint {
+  background-color: #DCFCE7;
+  color: #166534;
+}
+
+.lab-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  background-color: #0E4A84;
+  color: #FFFFFF !important;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.lab-link:hover {
+  background-color: #1D2475;
+}

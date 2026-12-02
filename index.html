@@ -2,40 +2,197 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  $1 content="width=device-width, initial-scale=1.0">
-  <title>첨단융합대학 소개</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>첨단융합대학 소개 - 한양대학교 ERICA</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <!-- 1. 머리말: 사이트 제목 -->
-  <header>
-   <div class="hyu-logo-box">
-  <img src="images/cm-a-02.png" alt="한양대학교 사자 캐릭터 마크" class="hyu-lion-logo">
-  <img src="images/hyu_slogan_white.png" alt="한양대학교 슬로건 The Engine of Korea" class="hyu-slogan-logo">
-</div>
-    <h1>첨단융합대학 소개</h1>
+<body class="home-body">
+
+  <!-- 1. 풀스크린 배경 슬라이더 + 고정 타이틀 히어로 -->
+  <header class="hero-slider-header">
+    <!-- 7장 자동 페이드 & 줌인 슬라이드 배경 -->
+    <div class="hero-slides" aria-hidden="true">
+      <div class="hero-slide active" style="background-image: url('images/hero_1.jpg');" data-credit="사진 1/7 · ERICA 호수공원 야경 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_2.jpg');" data-credit="사진 2/7 · 본관과 사자상 전경 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_3.jpg');" data-credit="사진 3/7 · ERICA 캠퍼스 및 자율주행 로봇 (출처: 한양대학교 ERICA 홍보실)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_4.jpg');" data-credit="사진 4/7 · 첨단융합대학 207동 (출처: 한양대학교 ERICA 첨단융합대학)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_5.jpg');" data-credit="사진 5/7 · 바이오데이터산업 전문인력양성사업 (출처: 한양대학교 ERICA 첨단융합대학)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_6.jpg');" data-credit="사진 6/7 · 한양대 ERICA 캠퍼스 전경 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_7.jpg');" data-credit="사진 7/7 · 차세대반도체 클린룸 연구 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- 상단 바: 공식 엠블럼 & 슬로건 고정 -->
+    <div class="hero-topbar">
+      <div class="hyu-logo-box">
+        <img src="images/cm-a-02.png" alt="한양대학교 사자 캐릭터 마크" class="hyu-lion-logo">
+        <div class="hyu-brand-text">
+          <span class="univ-name">HANYANG UNIVERSITY ERICA</span>
+          <span class="college-name">첨단융합대학</span>
+        </div>
+      </div>
+      <img src="images/hyu_slogan_white.png" alt="한양대학교 슬로건 The Engine of Korea" class="hyu-slogan-logo">
+    </div>
+
+    <!-- 중앙 고정 타이틀 -->
+    <div class="hero-center-title">
+      <span class="hero-pill">COLLEGE OF ADVANCED TECHNOLOGY AND CONVERGENCE</span>
+      <h1>첨단융합대학 소개</h1>
+      <p>반도체 · 바이오신약 · 국방지능정보, 미래 산업을 여는 한양 ERICA의 융합 허브</p>
+    </div>
+
+    <!-- 틀을 깬 대형 4대 메뉴 런처 독 (상단 작은 탭 대신 큼직한 카드형 내비게이션) -->
+    <nav class="hero-dock-nav" aria-label="주요 메뉴 바로가기">
+      <a href="index.html" class="dock-card active">
+        <span class="dock-num">01</span>
+        <div class="dock-info">
+          <strong>홈</strong>
+          <span>메인 비주얼 &amp; 한눈에 보기</span>
+        </div>
+        <span class="dock-arrow">↗</span>
+      </a>
+      <a href="pages/department.html" class="dock-card">
+        <span class="dock-num">02</span>
+        <div class="dock-info">
+          <strong>학부 소개</strong>
+          <span>3대 학부·전공 &amp; 이수과목</span>
+        </div>
+        <span class="dock-arrow">→</span>
+      </a>
+      <a href="pages/departmental-events.html" class="dock-card">
+        <span class="dock-num">03</span>
+        <div class="dock-info">
+          <strong>단과대 행사</strong>
+          <span>신입생 환영회 · 학술제 · 박람회</span>
+        </div>
+        <span class="dock-arrow">→</span>
+      </a>
+      <a href="pages/building.html" class="dock-card">
+        <span class="dock-num">04</span>
+        <div class="dock-info">
+          <strong>건물 안내</strong>
+          <span>207동 강의실 · 연구실 · 편의시설</span>
+        </div>
+        <span class="dock-arrow">→</span>
+      </a>
+    </nav>
+
+    <!-- 슬라이드 인디케이터 & 현재 사진 출처 표기 -->
+    <div class="hero-bottom-bar">
+      <div class="slide-dots" id="slideDots" aria-label="슬라이드 선택"></div>
+      <p class="slide-credit" id="slideCredit">사진 1/7 · ERICA 호수공원 야경 (출처: 한양대학교 ERICA 공식 홈페이지)</p>
+    </div>
   </header>
 
-  <!-- 2. 내비게이션: 페이지 이동 메뉴바 -->
-  <nav>
-    <ul>
-      <li><a href="index.html">홈</a></li>
-      <li><a href="pages/department.html">학부 소개</a></li>
-      <li><a href="pages/departmental-events.html">단과대 행사</a></li>
-      <li><a href="pages/building.html">건물 안내</a></li>
-    </ul>
-  </nav>
+  <!-- 2. 본문: 벤토(Bento) 그리드 스타일 주요 정보 안내 -->
+  <main class="home-main">
+    <div class="home-section-head">
+      <h2>한양대학교 ERICA 첨단융합대학 주요 안내</h2>
+      <p>신입생과 재학생을 위한 핵심 학부, 행사, 캠퍼스 공간 정보를 바로 확인하세요.</p>
+    </div>
 
-  <!-- 3. 본문: 메인 화면 핵심 내용 -->
-  <main>
-    <h2>단과대학 소개</h2>
-    <p>첨단융합대학 메인 페이지입니다.</p>
+    <!-- 벤토 그리드 레이아웃 -->
+    <div class="bento-grid">
+      <!-- 대형 메인 카드: 3대 첨단융합 학부 -->
+      <article class="bento-card bento-large">
+        <div class="bento-top">
+          <span class="bento-tag">ACADEMICS · 3개 핵심 학부</span>
+          <a href="pages/department.html" class="bento-more">전체 학부 비교하기 →</a>
+        </div>
+        <h3>미래 초격차 기술을 이끄는 3대 특화 학부</h3>
+        <p class="bento-desc">전공 탐색부터 1~4학년 전체 이수과목, 교내 주요 연구실까지 한 번에 살펴볼 수 있습니다.</p>
+
+        <div class="bento-dept-list">
+          <a href="pages/department/semi/index.html" class="bento-dept-item">
+            <span class="dept-icon">⚡</span>
+            <div>
+              <strong>차세대반도체융합공학부</strong>
+              <span>신소재·반도체 / 반도체·디스플레이</span>
+            </div>
+            <span class="go-mark">→</span>
+          </a>
+          <a href="pages/department/bio/index.html" class="bento-dept-item">
+            <span class="dept-icon">🧬</span>
+            <div>
+              <strong>바이오신약융합학부</strong>
+              <span>분자의약 / 바이오나노공학</span>
+            </div>
+            <span class="go-mark">→</span>
+          </a>
+          <a href="pages/department/defense/index.html" class="bento-dept-item">
+            <span class="dept-icon">🛰️</span>
+            <div>
+              <strong>국방지능정보융합공학부</strong>
+              <span>지능형시스템 / 국방전략기술(해군)</span>
+            </div>
+            <span class="go-mark">→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 우측 상단 카드: 단과대 행사 -->
+      <a href="pages/departmental-events.html" class="bento-card bento-link-card">
+        <span class="bento-tag mint">CAMPUS LIFE</span>
+        <h3>단과대 주요 행사</h3>
+        <p>새내기 배움터, 바이오·의약 취업진로 박람회, 캡스톤 경진대회 등 첨융대만의 생생한 프로그램 일정을 확인하세요.</p>
+        <span class="bento-footer-btn">행사 일정 보러가기 →</span>
+      </a>
+
+      <!-- 우측 하단 카드: 건물 안내 -->
+      <a href="pages/building.html" class="bento-card bento-link-card navy-accent">
+        <span class="bento-tag">FACILITIES · 207동</span>
+        <h3>첨단융합대학 건물 안내</h3>
+        <p>제1과학기술관(207동) 층별 강의실, 교수 연구실, 학생 휴게 라운지 및 캠퍼스 내 위치 안내입니다.</p>
+        <span class="bento-footer-btn">건물 가이드 열기 →</span>
+      </a>
+    </div>
   </main>
 
-  <!-- 4.팀 정보 -->
+  <!-- 3. 팀 정보 & UI 출처 -->
   <footer>
-    <p>03조 첨단융합대학 소개 프로젝트</p>
+    <p><strong>03조 첨단융합대학 소개 프로젝트</strong> &nbsp;|&nbsp; 한양대학교 ERICA 첨단융합대학</p>
+    <p class="credit">캐릭터 마크 및 슬로건 출처: 한양대학교 공식 UI (hanyang.ac.kr)</p>
   </footer>
-  <p class="credit">캐릭터 마크 및 슬로건 출처: 한양대학교 공식 UI (hanyang.ac.kr)</p>
+
+  <!-- 4.5초 간격 자동 슬라이드 & 클릭 전환 스크립트 -->
+  <script>
+    (function () {
+      const slides = document.querySelectorAll('.hero-slide');
+      const creditEl = document.getElementById('slideCredit');
+      const dotsContainer = document.getElementById('slideDots');
+      let current = 0;
+      let timer;
+
+      slides.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = idx === 0 ? 'slide-dot active' : 'slide-dot';
+        dot.setAttribute('aria-label', `${idx + 1}번 사진 보기`);
+        dot.addEventListener('click', () => {
+          goToSlide(idx);
+          resetTimer();
+        });
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = document.querySelectorAll('.slide-dot');
+
+      function goToSlide(index) {
+        slides[current].classList.remove('active');
+        dots[current].classList.remove('active');
+        current = (index + slides.length) % slides.length;
+        slides[current].classList.add('active');
+        dots[current].classList.add('active');
+        creditEl.textContent = slides[current].dataset.credit;
+      }
+
+      function resetTimer() {
+        clearInterval(timer);
+        timer = setInterval(() => goToSlide(current + 1), 4500);
+      }
+
+      resetTimer();
+    })();
+  </script>
 </body>
 </html>

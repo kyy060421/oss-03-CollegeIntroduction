@@ -11,22 +11,24 @@
     <h1>첨단융합대학 소개</h1>
   </header>
 
-  <nav>
+  <nav aria-label="주요 메뉴">
     <ul>
       <li><a href="../index.html">홈</a></li>
       <li><a href="department.html">학부 소개</a></li>
       <li><a href="departmental-events.html">단과대 행사</a></li>
-      <li><a href="building.html">건물 안내</a></li>
+      <li><a href="building.html" aria-current="page">건물 안내</a></li>
     </ul>
   </nav>
 
   <main>
-    <p><a href="building.html">&larr; 건물 안내 목록으로 돌아가기</a></p>
-
-    <div class="sub-nav">
-      <a href="welfare-info.html">건물·편의시설 안내</a>
-      <a href="welfare-food.html" class="active">식당·카페 가이드</a>
+    <div class="top-actions">
+      <a href="building.html" class="back-btn">&larr; 건물 안내 목록으로 돌아가기</a>
     </div>
+
+    <nav class="sub-nav" aria-label="학생복지관 세부 메뉴">
+      <a href="welfare-info.html">건물·편의시설 안내</a>
+      <a href="welfare-food.html" aria-current="page">식당·카페 가이드</a>
+    </nav>
 
     <section>
       <h2>학생복지관 식당 &amp; 카페 가이드</h2>
@@ -82,7 +84,9 @@
       </ul>
     </section>
 
-    <p><a href="welfare-info.html">&larr; 건물·편의시설 안내로 돌아가기</a></p>
+    <div class="bottom-actions">
+      <a href="welfare-info.html" class="next-btn">&larr; 건물·편의시설 안내로 돌아가기</a>
+    </div>
   </main>
 
   <footer>

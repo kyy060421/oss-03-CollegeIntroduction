@@ -154,7 +154,6 @@
     <p class="credit">캐릭터 마크 및 슬로건 출처: 한양대학교 공식 UI (hanyang.ac.kr)</p>
   </footer>
 
-  <!-- 4.5초 간격 자동 슬라이드 & 클릭 전환 스크립트 -->
   <script>
     (function () {
       const slides = document.querySelectorAll('.hero-slide');
@@ -178,9 +177,15 @@
       const dots = document.querySelectorAll('.slide-dot');
 
       function goToSlide(index) {
+        const next = (index + slides.length) % slides.length;
+        if (next === current) return;
+
+        slides.forEach(s => s.classList.remove('prev'));
         slides[current].classList.remove('active');
+        slides[current].classList.add('prev');
         dots[current].classList.remove('active');
-        current = (index + slides.length) % slides.length;
+
+        current = next;
         slides[current].classList.add('active');
         dots[current].classList.add('active');
         creditEl.textContent = slides[current].dataset.credit;
@@ -188,7 +193,7 @@
 
       function resetTimer() {
         clearInterval(timer);
-        timer = setInterval(() => goToSlide(current + 1), 4500);
+        timer = setInterval(() => goToSlide(current + 1), 3200);
       }
 
       resetTimer();

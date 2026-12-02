@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap');
+@charset "UTF-8";
 
 * {
   box-sizing: border-box;
@@ -7,474 +7,96 @@
 }
 
 body {
-  font-family: 'Noto Sans KR', sans-serif;
-  font-size: 1rem;
-  line-height: 1.75;
-  color: #3F3D42;
-  background-color: #F4F5F7;
-  letter-spacing: -0.02em;
-  overflow-x: hidden;
+  font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  background-color: #F4F7FB;
+  color: #1E293B;
+  line-height: 1.65;
+  word-break: keep-all;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
+/* 상단 남색 헤더 - 여백 및 반응형 안정화 */
 header {
-  position: relative;
-  background: linear-gradient(135deg, #1D2475 0%, #0E4A84 65%, #1B5E9E 100%);
+  background: linear-gradient(135deg, #0E4A84 0%, #1D2475 100%);
   color: #FFFFFF;
-  padding: clamp(104px, 18vw, 132px) 16px 26px;
+  padding: 40px 20px 32px;
   text-align: center;
-  border-bottom: 4px solid #898C8E;
-  box-shadow: 0 4px 20px rgba(29, 36, 117, 0.22);
+  box-shadow: 0 4px 16px rgba(14, 74, 132, 0.18);
 }
 
-header::before {
-  content: "";
-  position: absolute;
-  top: 22px;
-  left: max(16px, calc(50% - 165px));
-  width: clamp(62px, 15vw, 84px);
-  height: clamp(62px, 15vw, 84px);
-  background-color: #FFFFFF;
-  background-image: url('../images/cm-a-01.png');
-  background-repeat: no-repeat;
-  background-size: 76% 76%;
-  background-position: center;
-  border-radius: 50%;
-  border: 3px solid #898C8E;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
-}
-
-header::after {
-  content: "";
-  position: absolute;
-  top: 22px;
-  left: max(90px, calc(50% - 65px));
-  width: min(230px, calc(100vw - 108px));
-  height: clamp(62px, 15vw, 84px);
-  background-image: url('../images/hyu_slogan_white.png');
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: left center;
-  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.35));
+header .header-badge {
+  display: inline-block;
+  padding: 4px 14px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #E0F2FE;
 }
 
 header h1 {
-  font-size: clamp(1.45rem, 4vw, 2.15rem);
+  font-size: 1.95rem;
   font-weight: 800;
+  letter-spacing: -0.02em;
   margin-bottom: 8px;
-  letter-spacing: -0.03em;
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
 }
 
 header p {
-  font-size: clamp(0.9rem, 2.5vw, 1rem);
-  color: #E2E8F0;
-  max-width: 680px;
-  margin: 0 auto 22px;
+  font-size: 1rem;
+  color: #CBD5E1;
+  max-width: 720px;
+  margin: 0 auto 24px;
 }
 
+/* 상단 메인 내비게이션 */
 nav {
-  position: sticky;
-  top: 10px;
-  z-index: 100;
-  background-color: rgba(29, 36, 117, 0.94);
-  backdrop-filter: blur(8px);
-  padding: 10px 16px;
-  border-radius: 12px;
-  border: 1px solid rgba(137, 140, 142, 0.4);
-  max-width: 1000px;
-  margin: 0 auto;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
 }
 
 nav ul {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
   list-style: none;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  background-color: rgba(15, 23, 42, 0.28);
+  padding: 8px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 nav a {
   display: inline-block;
+  padding: 9px 18px;
+  border-radius: 10px;
   color: #FFFFFF;
   text-decoration: none;
-  font-size: 0.95rem;
   font-weight: 700;
-  padding: 8px 18px;
-  border-radius: 8px;
+  font-size: 0.94rem;
   transition: all 0.2s ease;
 }
 
 nav a:hover {
-  background-color: #FFFFFF;
-  color: #0E4A84;
-  transform: translateY(-1px);
+  background-color: rgba(255, 255, 255, 0.18);
 }
 
+nav a.nav-active {
+  background-color: #FFFFFF;
+  color: #0E4A84;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 메인 컨테이너 */
 main {
-  max-width: 1000px;
-  margin: 36px auto;
+  max-width: 1120px;
+  margin: 28px auto 60px;
   padding: 0 20px;
 }
 
-section {
-  background-color: #FFFFFF;
-  padding: 30px;
-  margin-bottom: 24px;
-  border: 1px solid #E2E8F0;
-  border-top: 4px solid #0E4A84;
-  border-radius: 14px;
-  box-shadow: 0 4px 14px rgba(63, 61, 66, 0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-section:hover {
-  box-shadow: 0 8px 24px rgba(14, 74, 132, 0.1);
-}
-
-section h2 {
-  font-size: 1.4rem;
-  font-weight: 800;
-  color: #0E4A84;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 18px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #F1F5F9;
-}
-
-section h2::before {
-  content: "";
-  display: inline-block;
-  width: 6px;
-  height: 22px;
-  background: linear-gradient(to bottom, #0E4A84, #898C8E);
-  border-radius: 3px;
-}
-
-section ul {
-  list-style: none;
-  display: grid;
-  gap: 10px;
-}
-
-section ul li {
-  padding: 14px 18px;
-  background-color: #F8FAFC;
-  border-radius: 10px;
-  border: 1px solid #E2E8F0;
-  border-left: 4px solid #898C8E;
-  transition: all 0.2s ease;
-}
-
-section ul li:hover {
-  background-color: #F0F5FA;
-  border-left-color: #0E4A84;
-  transform: translateX(3px);
-}
-
-section ul li a {
-  color: #0E4A84;
-  font-size: 1.05rem;
-  font-weight: 700;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-section ul li a::after {
-  content: "→";
-  font-size: 0.95rem;
-  color: #6CCA98;
-  transition: transform 0.2s ease;
-}
-
-section ul li a:hover {
-  color: #1D2475;
-}
-
-section ul li a:hover::after {
-  transform: translateX(4px);
-}
-
-section ul li p {
-  margin-top: 6px;
-  font-size: 0.94rem;
-  color: #3F3D42;
-}
-
-main > p {
-  text-align: right;
-  margin: 20px 0;
-}
-
-main > p a {
-  display: inline-block;
-  background-color: #0E4A84;
-  color: #FFFFFF;
-  font-weight: 700;
-  text-decoration: none;
-  padding: 12px 24px;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(14, 74, 132, 0.22);
-  transition: all 0.2s ease;
-}
-
-main > p a:hover {
-  background-color: #1D2475;
-  transform: translateY(-2px);
-}
-
-details {
-  background-color: #F8FAFC;
-  border: 1px solid #CBD5E1;
-  border-radius: 10px;
-  padding: 14px 18px;
-  margin-bottom: 12px;
-}
-
-details[open] {
-  background-color: #FFFFFF;
-  border-color: #0E4A84;
-  box-shadow: 0 4px 12px rgba(14, 74, 132, 0.07);
-}
-
-summary {
-  cursor: pointer;
-  color: #0E4A84;
-  font-size: 1.08rem;
-  font-weight: 700;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-summary::after {
-  content: "+";
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: #FFFFFF;
-  background-color: #898C8E;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-details[open] summary::after {
-  content: "−";
-  background-color: #0E4A84;
-}
-
-details[open] summary {
-  margin-bottom: 14px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #E2E8F0;
-}
-
-.cards {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-
-.cards article {
-  flex: 1 1 260px;
-  background-color: #FFFFFF;
-  padding: 20px;
-  border-radius: 12px;
-  border: 1px solid #E2E8F0;
-  border-bottom: 3px solid #6CCA98;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s ease;
-}
-
-.cards article:nth-child(2n) {
-  border-bottom-color: #FF8672;
-}
-
-.cards article:hover {
-  transform: translateY(-4px);
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 14px;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-}
-
-caption {
-  font-weight: 700;
-  color: #0E4A84;
-  margin-bottom: 10px;
-  text-align: left;
-}
-
-th, td {
-  border-bottom: 1px solid #E2E8F0;
-  padding: 12px 16px;
-  text-align: left;
-}
-
-th {
-  background-color: #0E4A84;
-  color: #FFFFFF;
-  font-weight: 700;
-}
-
-tr:nth-child(even) td {
-  background-color: #F8FAFC;
-}
-
-footer {
-  background-color: #3F3D42;
-  color: #E2E8F0;
-  text-align: center;
-  padding: 28px 16px;
-  margin-top: 56px;
-  border-top: 4px solid #898C8E;
-  font-size: 0.9rem;
-}
-
-.credit {
-  font-size: 0.8rem;
-  color: #CBD5E1;
-  margin-top: 6px;
-}
-
-@media (max-width: 768px) {
-  nav {
-    top: 0;
-    border-radius: 0;
-  }
-
-  nav ul {
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  nav a {
-    width: 100%;
-    text-align: center;
-  }
-
-  section {
-    padding: 20px 16px;
-  }
-
-  .cards article {
-    flex-basis: 100%;
-  }
-
-  table {
-    display: block;
-    overflow-x: auto;
-  }
-}
-/* 어떤 상황에서도 로고 크기가 화면을 뚫지 못하게 강제 제한 */
-header .hyu-logo-box {
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  gap: 14px !important;
-  margin-bottom: 14px !important;
-  flex-wrap: wrap !important;
-}
-
-header .hyu-lion-logo {
-  width: clamp(54px, 13vw, 76px) !important;
-  height: clamp(54px, 13vw, 76px) !important;
-  max-width: 76px !important;
-  max-height: 76px !important;
-  object-fit: contain !important;
-  background-color: #FFFFFF !important;
-  padding: 6px !important;
-  border-radius: 50% !important;
-  border: 3px solid #898C8E !important;
-}
-
-header .hyu-slogan-logo {
-  width: auto !important;
-  height: clamp(28px, 7vw, 44px) !important;
-  max-width: 60vw !important;
-  max-height: 44px !important;
-  object-fit: contain !important;
-}
-
-/* 학과 내부 탭 메뉴 (학과 소개 / 이수과목 / 교내 연구실) */
-.sub-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 24px;
-  background: #FFFFFF;
-  padding: 12px;
-  border-radius: 12px;
-  border: 1px solid #E2E8F0;
-}
-
-.sub-tabs a {
-  flex: 1 1 140px;
-  text-align: center;
-  padding: 10px 14px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: #0E4A84;
-  background-color: #F1F5F9;
-  transition: all 0.2s ease;
-}
-
-.sub-tabs a:hover,
-.sub-tabs a.active {
-  background-color: #0E4A84;
-  color: #FFFFFF;
-}
-
-.badge {
-  display: inline-block;
-  padding: 4px 10px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  border-radius: 20px;
-  background-color: #E0F2FE;
-  color: #0E4A84;
-  margin: 3px 4px 3px 0;
-}
-
-.badge.mint {
-  background-color: #DCFCE7;
-  color: #166534;
-}
-
-.lab-link {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 6px 12px;
-  background-color: #0E4A84;
-  color: #FFFFFF !important;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-/* 현재 위치 표시 (홈 > 학부 소개 > 현재 페이지) */
+/* 현재 위치 표시 (브레드크럼) */
 .breadcrumb {
   display: flex;
   align-items: center;
@@ -505,17 +127,11 @@ header .hyu-slogan-logo {
   font-weight: 800;
 }
 
-/* 상단 nav 현재 페이지 하이라이트 */
-nav a.nav-active {
-  background-color: #FFFFFF;
-  color: #0E4A84;
-}
-
-/* 학과 내부 전환 탭 (① 학부·전공 & 연구실 / ② 학년별 전체 이수과목) */
+/* 학과 내부 전환 탭 */
 .sub-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   margin-bottom: 24px;
   background: #FFFFFF;
   padding: 12px;
@@ -524,9 +140,9 @@ nav a.nav-active {
 }
 
 .sub-tabs a {
-  flex: 1 1 160px;
+  flex: 1 1 200px;
   text-align: center;
-  padding: 10px 14px;
+  padding: 11px 16px;
   border-radius: 8px;
   text-decoration: none;
   font-weight: 700;
@@ -542,42 +158,135 @@ nav a.nav-active {
   color: #FFFFFF;
 }
 
-/* 과하지 않고 단정한 학부 맞춤 SVG 일러스트 헤더 */
-.dept-visual {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%);
-  border: 1px solid #DBEAFE;
-  border-radius: 10px;
-  padding: 14px 16px;
-  margin-bottom: 14px;
+/* 섹션 박스 및 직관적인 아이콘 마크 제목 */
+section {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 26px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
 }
 
-.dept-visual svg {
-  width: 44px;
-  height: 44px;
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #0E4A84;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #EFF6FF;
+}
+
+.title-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background-color: #EFF6FF;
+  color: #0E4A84;
   flex-shrink: 0;
 }
 
-.dept-visual .visual-tag {
-  font-size: 0.8rem;
-  font-weight: 800;
-  color: #0E4A84;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+.title-icon svg {
+  width: 20px;
+  height: 20px;
 }
 
-/* 전공 알약 배지 및 이동 버튼 */
+/* 3열 카드 그리드 - 높이 및 하단 버튼 완벽 일렬 정렬 */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.cards article {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 22px;
+  border-bottom: 4px solid #0E4A84;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cards article:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(14, 74, 132, 0.1);
+}
+
+.cards article.mint-line {
+  border-bottom-color: #2E9E6B;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.card-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: #EFF6FF;
+  color: #0E4A84;
+  flex-shrink: 0;
+}
+
+.card-mark.mint {
+  background-color: #ECFDF5;
+  color: #166534;
+}
+
+.card-mark svg {
+  width: 20px;
+  height: 20px;
+}
+
+.cards article h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1E293B;
+}
+
+.cards article p {
+  font-size: 0.94rem;
+  color: #475569;
+}
+
+/* 카드 하단 영역 (배지 + 버튼을 항상 바닥에 일렬 고정) */
+.card-footer {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
 .badge {
   display: inline-block;
   padding: 4px 10px;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
   border-radius: 20px;
   background-color: #E0F2FE;
   color: #0E4A84;
-  margin: 4px 6px 4px 0;
 }
 
 .badge.mint {
@@ -587,12 +296,13 @@ nav a.nav-active {
 
 .lab-link {
   display: inline-block;
-  margin-top: 12px;
-  padding: 8px 14px;
+  width: 100%;
+  text-align: center;
+  padding: 10px 14px;
   background-color: #0E4A84;
   color: #FFFFFF !important;
-  border-radius: 8px;
-  font-size: 0.88rem;
+  border-radius: 9px;
+  font-size: 0.9rem;
   font-weight: 700;
   text-decoration: none !important;
   transition: background-color 0.2s ease;
@@ -600,4 +310,196 @@ nav a.nav-active {
 
 .lab-link:hover {
   background-color: #1D2475;
+}
+
+/* 사진 갤러리 (3장씩 배치 + 출처 캡션) */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.photo-card {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.photo-card img,
+.card-thumb img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  background-color: #E2E8F0;
+}
+
+.card-thumb {
+  margin-bottom: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #E2E8F0;
+}
+
+.card-thumb img {
+  height: 160px;
+}
+
+.photo-caption,
+.thumb-source {
+  padding: 10px 14px;
+  font-size: 0.82rem;
+  color: #64748B;
+  background-color: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+  line-height: 1.45;
+}
+
+.thumb-source {
+  padding: 6px 10px;
+  font-size: 0.76rem;
+}
+
+.photo-caption strong {
+  display: block;
+  color: #1E293B;
+  font-size: 0.88rem;
+  margin-bottom: 2px;
+}
+
+/* 표 스타일 및 연구실 방문 버튼화 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 0.93rem;
+}
+
+caption {
+  text-align: left;
+  font-size: 0.88rem;
+  color: #64748B;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+thead th {
+  background-color: #0E4A84;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 14px;
+}
+
+thead th:first-child {
+  border-top-left-radius: 8px;
+}
+
+thead th:last-child {
+  border-top-right-radius: 8px;
+}
+
+tbody td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #E2E8F0;
+  vertical-align: middle;
+}
+
+tbody tr:hover {
+  background-color: #F8FAFC;
+}
+
+/* 연구실 방문 버튼 (파란 기본 밑줄 제거) */
+.table-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  background-color: #EFF6FF;
+  color: #0E4A84 !important;
+  border: 1px solid #BFDBFE;
+  border-radius: 7px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.table-btn:hover {
+  background-color: #0E4A84;
+  color: #FFFFFF !important;
+  border-color: #0E4A84;
+}
+
+/* 학년별 이수과목 아코디언 (<details>) */
+details {
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background-color: #FFFFFF;
+  overflow: hidden;
+}
+
+summary {
+  padding: 14px 18px;
+  font-weight: 800;
+  font-size: 1rem;
+  color: #0E4A84;
+  background-color: #F8FAFC;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "펼치기 ▼";
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #64748B;
+}
+
+details[open] summary {
+  background-color: #EFF6FF;
+  border-bottom: 1px solid #CBD5E1;
+}
+
+details[open] summary::after {
+  content: "접기 ▲";
+  color: #0E4A84;
+}
+
+details table {
+  margin-top: 0;
+}
+
+/* 하단 푸터 */
+footer {
+  background-color: #1E293B;
+  color: #CBD5E1;
+  text-align: center;
+  padding: 24px 16px;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  header h1 {
+    font-size: 1.55rem;
+  }
+  section {
+    padding: 20px 16px;
+  }
+  thead th, tbody td {
+    padding: 10px 8px;
+    font-size: 0.86rem;
+  }
 }

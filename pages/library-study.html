@@ -5,6 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>학술정보관 열람실·스터디룸 가이드 - 한양대 ERICA</title>
   <link rel="stylesheet" href="../css/style.css">
+  <style>
+    main section ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    main section li {
+      margin-bottom: 6px;
+    }
+
+    .study-cards .card h3 {
+      display: block;
+      color: #FFFFFF;
+      padding: 10px 14px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      font-size: 1.05rem;
+    }
+
+    /* 1. 제1·제2열람실 & 집중열람실 (남색) */
+    .study-cards .card:nth-child(1) {
+      background-color: #F0F7FF;
+      border-color: #BFDBFE;
+      border-bottom-color: #0E4A84;
+    }
+
+    .study-cards .card:nth-child(1) h3 {
+      background-color: #0E4A84;
+    }
+
+    /* 2. 그룹스터디룸 & 노상일 HOLMZ (청록색) */
+    .study-cards .card:nth-child(2) {
+      background-color: #F0FDFA;
+      border-color: #99F6E4;
+      border-bottom-color: #0F766E;
+    }
+
+    .study-cards .card:nth-child(2) h3 {
+      background-color: #0F766E;
+    }
+
+    /* 3. 멀티스페이스 & 상상라운지 (인디고) */
+    .study-cards .card:nth-child(3) {
+      background-color: #EEF2FF;
+      border-color: #C7D2FE;
+      border-bottom-color: #4338CA;
+    }
+
+    .study-cards .card:nth-child(3) h3 {
+      background-color: #4338CA;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -35,7 +87,7 @@
       <p>시험 기간 개인 집중 학습부터 팀 프로젝트 회의, 영상 제작까지 목적에 맞게 골라 쓸 수 있는 주요 공간입니다.</p>
     </section>
 
-    <section class="cards">
+    <section class="cards study-cards">
       <article class="card">
         <h3>제1·제2열람실 &amp; 집중열람실</h3>
         <p>조용한 분위기에서 시험 공부와 개인 과제에 몰입할 수 있는 기본 학습 공간입니다.</p>

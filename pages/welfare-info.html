@@ -5,6 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>학생복지관 시설 안내 - 첨단융합대학 소개</title>
   <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .building-intro {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    main img.building-photo {
+      display: block;
+      width: 300px;
+      flex-shrink: 0;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 12px;
+      margin: 0;
+    }
+
+    .building-intro-text p {
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    .building-intro-text ul {
+      color: #475569;
+    }
+
+    main section ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    main section li {
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .building-intro {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      main img.building-photo {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+      }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -32,8 +80,17 @@
 
     <section>
       <h2>학생복지관 소개</h2>
-      <img class="building-photo" src="../images/welfare2.jpeg" alt="한양대 ERICA 학생복지관 외관">
-      <p>학생복지관은 호수공원 옆에 위치한 학생 편의 건물입니다. 1층이 호수공원과 바로 연결되어 있고, 식당·카페·서점·복사실 등 대학 생활에 필요한 시설이 한곳에 모여 있습니다.</p>
+      <div class="building-intro">
+        <img class="building-photo" src="../images/welfare2.jpeg" alt="한양대 ERICA 학생복지관 외관">
+        <div class="building-intro-text">
+          <p>학생복지관은 호수공원 옆에 위치한 학생 편의 건물입니다. 1층이 호수공원과 바로 연결되어 있고, 식당·카페·서점·복사실 등 대학 생활에 필요한 시설이 한곳에 모여 있습니다.</p>
+          <ul>
+            <li><strong>위치:</strong> 호수공원 바로 옆 (1층 산책로 연결)</li>
+            <li><strong>주요 시설:</strong> 학생식당, 푸드코트, 카페, 서점, 복사실</li>
+            <li><strong>추천 활용:</strong> 점심 식사, 공강 휴식, 교재 구매 및 인쇄</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section>

@@ -5,6 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>학생복지관 식당·카페 - 첨단융합대학 소개</title>
   <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .cards.cards-2col {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .cards-2col .card {
+      box-sizing: border-box;
+      flex: 0 1 calc(50% - 10px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cards-2col .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+
+    main section ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    main section li {
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 768px) {
+      .cards-2col .card {
+        flex-basis: 100%;
+      }
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -35,7 +72,7 @@
       <p>공강 시간이나 점심시간에 식사하고 음료를 즐길 수 있는 학생복지관 내 주요 매장입니다.</p>
     </section>
 
-    <section class="cards">
+    <section class="cards cards-2col">
       <article class="card">
         <img src="../images/welfare-cafeteria.jpeg" alt="학생복지관 2층 학생식당 전경">
         <h3>2층 학생식당</h3>

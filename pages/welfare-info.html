@@ -7,16 +7,17 @@
   <link rel="stylesheet" href="../css/style.css">
   <style>
     .building-intro {
-      display: flex;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       align-items: center;
-      gap: 28px;
+      gap: 32px;
     }
 
     main img.building-photo {
       display: block;
-      width: 300px;
-      flex-shrink: 0;
-      aspect-ratio: 1 / 1;
+      width: 100%;
+      max-width: none;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       border-radius: 12px;
       margin: 0;
@@ -24,7 +25,7 @@
 
     .building-intro-text p {
       margin-bottom: 14px;
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     .building-intro-text ul {
@@ -42,14 +43,8 @@
 
     @media (max-width: 768px) {
       .building-intro {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      main img.building-photo {
-        width: 100%;
-        max-width: 360px;
-        margin: 0 auto;
+        grid-template-columns: 1fr;
+        gap: 20px;
       }
     }
   </style>

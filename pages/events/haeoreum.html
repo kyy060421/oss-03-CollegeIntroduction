@@ -1,18 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>해오름식</title>
+    <title>해오름식 - 첨단융합대학</title>
     <link rel="stylesheet" href="../../css/style.css">
 </head>
-<body>
-    <main>
-        <h1>해오름식</h1>
-        <hr>
 
+<body>
+    <header>
+        <span class="header-badge">첨단융합대학 행사</span>
+        <h1>해오름식</h1>
+        <p>새로운 학기의 시작을 기념하고 캠퍼스의 안녕과 발전을 기원하는 행사</p>
+    </header>
+
+    <main>
+        <!-- 현재 위치 -->
+        <div class="breadcrumb">
+            <a href="../../index.html">홈</a>
+            <span>&gt;</span>
+            <a href="../departmental-events.html">단과대 행사</a>
+            <span>&gt;</span>
+            <span class="current">해오름식</span>
+        </div>
+
+        <!-- 행사 소개 -->
         <section>
-            <h2>행사 소개</h2>
+            <h2 class="section-title">행사 소개</h2>
             <p>
                 해오름식은 새로운 학기를 맞이하거나 대학 생활을
                 시작하며 마주하는 첫 단과대학 행사입니다.
@@ -24,113 +39,139 @@
             </p>
         </section>
 
+        <!-- 행사 안내 -->
         <section>
-            <h2>행사 안내</h2>
-            <table border="1">
-                <tr>
-                    <th>참여 대상</th>
-                    <td>첨단융합대학 학우</td>
-                </tr>
-                <tr>
-                    <th>진행 시기</th>
-                    <td>1학기 초</td>
-                </tr>
-                <tr>
-                    <th>행사 목적</th>
-                    <td>새 학기 시작 기념 및 캠퍼스의 안녕과 발전 기원</td>
-                </tr>
+            <h2 class="section-title">행사 안내</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">구분</th>
+                        <th scope="col">내용</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">참여 대상</th>
+                        <td>첨단융합대학 학우</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">진행 시기</th>
+                        <td>1학기 초</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">행사 목적</th>
+                        <td>새 학기 시작 기념 및 캠퍼스의 안녕과 발전 기원</td>
+                    </tr>
+                </tbody>
             </table>
         </section>
 
+        <!-- 주요 프로그램 -->
         <section>
-            <h2>주요 프로그램</h2>
+            <h2 class="section-title">주요 프로그램</h2>
 
-            <article style="margin-bottom: 20px;">
-                <h3>1. 신입생 타임캡슐 봉인식</h3>
-                <p>
-                    10년 후의 나에게 메시지를 보내는 행사입니다.
-                    대학 생활을 시작하는 순간의 설렘과 다짐,
-                    앞으로 이루고 싶은 꿈을 타임캡슐에 담아
-                    미래의 자신에게 전달합니다.
-                    봉인된 타임캡슐은 제1과학기술관
-                    1층 벽면에 보관됩니다.
-                </p>
-            </article>
+            <div class="cards-2col">
+                <article>
+                    <h3>신입생 타임캡슐 봉인식</h3>
+                    <p>
+                        10년 후의 나에게 메시지를 보내는 행사입니다.
+                        대학 생활을 시작하는 순간의 설렘과 다짐,
+                        앞으로 이루고 싶은 꿈을 타임캡슐에 담아
+                        미래의 자신에게 전달합니다.
+                        봉인된 타임캡슐은 제1과학기술관
+                        1층 벽면에 보관됩니다.
+                    </p>
+                </article>
 
-            <article style="margin-bottom: 20px;">
-                <h3>2. 학과별 담금주</h3>
-                <p>
-                    각 학과의 회장단이 직접 담그는 담금주로,
-                    새로운 한 해의 시작을 맞이하여
-                    학우들의 안녕과 행복을 기원하는 시간입니다.
-                </p>
-            </article>
+                <article>
+                    <h3>학과별 담금주 행사</h3>
+                    <p>
+                        각 학과 회장단이 주관하는 기념행사로,
+                        새로운 한 해의 시작을 맞이하여
+                        학우들의 안녕과 행복을 기원하는 시간입니다.
+                    </p>
+                </article>
 
-            <article style="margin-bottom: 20px;">
-                <h3>3. 공연 무대</h3>
-                <p>
-                    첨단융합대학 소속 동아리에서 준비한
-                    특별 공연을 감상할 수 있습니다.
-                    또한 첨단융합대학 소속 학우라면 누구나
-                    참여할 수 있는 장기자랑을 통해
-                    자신의 재능과 끼를 선보일 수 있습니다.
-                </p>
-            </article>
+                <article>
+                    <h3>공연 무대</h3>
+                    <p>
+                        첨단융합대학 소속 동아리에서 준비한
+                        특별 공연을 감상할 수 있습니다.
+                        또한 첨단융합대학 소속 학우라면 누구나
+                        참여할 수 있는 장기자랑을 통해
+                        자신의 재능과 끼를 선보일 수 있습니다.
+                    </p>
+                </article>
 
-            <article style="margin-bottom: 20px;">
-                <h3>4. 상시 부스</h3>
-                <p>
-                    매년 달라지는 해오름식의 콘셉트에 맞추어
-                    다양한 게임 부스와 즐길 거리가 마련됩니다.
-                    학우들과 함께 여러 체험 활동을 즐기며
-                    축제 분위기를 느낄 수 있습니다.
-                </p>
-            </article>
+                <article>
+                    <h3>상시 부스</h3>
+                    <p>
+                        매년 달라지는 해오름식의 콘셉트에 맞추어
+                        다양한 게임 부스와 즐길 거리가 마련됩니다.
+                        학우들과 함께 여러 체험 활동을 즐기며
+                        축제 분위기를 느낄 수 있습니다.
+                    </p>
+                </article>
 
-            <article style="margin-bottom: 20px;">
-                <h3>5. 포토부스</h3>
-                <p>
-                    해오름식에 참여한 학우들이 친구 및 선후배와
-                    함께 사진을 찍으며 새 학기의 시작을
-                    특별한 추억으로 남길 수 있는 공간입니다.
-                </p>
-            </article>
+                <article>
+                    <h3>포토부스</h3>
+                    <p>
+                        해오름식에 참여한 학우들이 친구 및 선후배와
+                        함께 사진을 찍으며 새 학기의 시작을
+                        특별한 추억으로 남길 수 있는 공간입니다.
+                    </p>
+                </article>
+            </div>
         </section>
 
-                       <section>
-            <h2>관련 게시물</h2>
+        <!-- 관련 게시물 -->
+        <section>
+            <h2 class="section-title">관련 게시물</h2>
             <p>
                 2026학년도 해오름식 관련 게시물입니다.
                 이전 학년도 행사의 주요 프로그램과
                 다양한 즐길 거리, 행사 분위기를
                 미리 확인할 수 있습니다.
             </p>
-            <ul>
-                <li>
-                    <a href="https://www.instagram.com/p/DWBeM6-CTOQ/"
-                       target="_blank" rel="noopener noreferrer">
-                        2026학년도 해오름식 관련 게시물 1
-                    </a>
-                </li>
-                <li>
-                    <a href="https://www.instagram.com/p/DWDzXlqCZc0/"
-                       target="_blank" rel="noopener noreferrer">
-                        2026학년도 해오름식 관련 게시물 2
-                    </a>
-                </li>
-            </ul>
+
+            <div class="sub-tabs">
+                <a href="https://www.instagram.com/p/DWBeM6-CTOQ/"
+                   target="_blank" rel="noopener noreferrer">
+                    2026학년도 해오름식 관련 게시물 1 ↗
+                </a>
+
+                <a href="https://www.instagram.com/p/DWDzXlqCZc0/"
+                   target="_blank" rel="noopener noreferrer">
+                    2026학년도 해오름식 관련 게시물 2 ↗
+                </a>
+            </div>
+
+            <p class="thumb-source">
+                출처: 첨단융합대학 학생회 공식 인스타그램
+                (2026학년도 해오름식 관련 게시물)
+            </p>
         </section>
 
-        <p>
-            ※ 위 내용은 이전 학년도 행사를 바탕으로
-            작성되었으며, 세부 일정 및 프로그램은
-            매년 달라질 수 있습니다.
-        </p>
+        <!-- 행사 안내 사항 -->
+        <section>
+            <p>
+                ※ 본 페이지는 2026학년도 행사를 바탕으로 작성되었습니다.
+                2027학년도 행사의 세부 일정 및 프로그램은 변경될 수 있으므로
+                추후 학생회 공지를 참고해 주세요.
+            </p>
+        </section>
 
-        <hr>
-        <a href="../departmental-events.html">
-            ← 행사 목록으로 돌아가기
-        </a>
+        <!-- 행사 목록으로 돌아가기 -->
+        <div class="top-actions">
+            <a href="../departmental-events.html" class="back-btn">
+                ← 행사 목록으로 돌아가기
+            </a>
+        </div>
     </main>
+
+    <footer>
+        <p>한양대학교 ERICA 첨단융합대학</p>
+    </footer>
 </body>
 </html>

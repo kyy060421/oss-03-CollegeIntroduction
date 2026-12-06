@@ -1,18 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>내일 바이오</title>
+    <title>내일 바이오 - 첨단융합대학</title>
     <link rel="stylesheet" href="../../css/style.css">
 </head>
-<body>
-    <main>
-        <h1>내일 바이오</h1>
-        <hr>
 
+<body>
+    <header>
+        <span class="header-badge">첨단융합대학 행사</span>
+        <h1>내일 바이오</h1>
+        <p>함께하는 미션을 통해 선후배 간의 새로운 인연을 만드는 교류 행사</p>
+    </header>
+
+    <main>
+        <!-- 현재 위치 -->
+        <div class="breadcrumb">
+            <a href="../../index.html">홈</a>
+            <span>&gt;</span>
+            <a href="../departmental-events.html">단과대 행사</a>
+            <span>&gt;</span>
+            <span class="current">내일 바이오</span>
+        </div>
+
+        <!-- 행사 소개 -->
         <section>
-            <h2>행사 소개</h2>
+            <h2 class="section-title">행사 소개</h2>
             <p>
                 내일 바이오는 첨단융합대학의 선후배들이
                 함께 활동하며 친목을 쌓을 수 있는 교류 행사입니다.
@@ -26,76 +41,143 @@
             </p>
         </section>
 
+        <!-- 행사 안내 -->
         <section>
-            <h2>행사 안내</h2>
-            <table border="1">
-                <tr>
-                    <th>참여 대상</th>
-                    <td>첨단융합대학 학우</td>
-                </tr>
-                <tr>
-                    <th>진행 기간</th>
-                    <td>한 학기</td>
-                </tr>
-                <tr>
-                    <th>조 구성</th>
-                    <td>조별 약 8명</td>
-                </tr>
-                <tr>
-                    <th>진행 방식</th>
-                    <td>조별 미션 수행</td>
-                </tr>
-                <tr>
-                    <th>참여 혜택</th>
-                    <td>미션 수행 우수 팀 상품 지급</td>
-                </tr>
+            <h2 class="section-title">행사 안내</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">구분</th>
+                        <th scope="col">내용</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">참여 대상</th>
+                        <td>첨단융합대학 학우</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">진행 기간</th>
+                        <td>한 학기</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">조 구성</th>
+                        <td>조별 약 8명</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">진행 방식</th>
+                        <td>조별 미션 수행</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">참여 혜택</th>
+                        <td>미션 수행 우수 팀 상품 지급</td>
+                    </tr>
+                </tbody>
             </table>
         </section>
 
+        <!-- 주요 활동 -->
         <section>
-            <h2>주요 활동</h2>
+            <h2 class="section-title">주요 활동</h2>
 
-            <article style="margin-bottom: 20px;">
-                <h3>1. 선후배 교류</h3>
-                <p>
-                    선후배가 하나의 조를 이루어 함께 활동하며
-                    서로를 알아가는 시간을 가집니다.
-                    평소 교류할 기회가 적었던 학우들과
-                    새로운 인연을 만들 수 있습니다.
-                </p>
-            </article>
+            <div class="cards-2col">
+                <article>
+                    <h3>선후배 교류</h3>
+                    <p>
+                        선후배가 하나의 조를 이루어 함께 활동하며
+                        서로를 알아가는 시간을 가집니다.
+                        평소 교류할 기회가 적었던 학우들과
+                        새로운 인연을 만들 수 있습니다.
+                    </p>
+                </article>
 
-           <article style="margin-bottom: 20px;">
-                <h3>2. 조별 미션 수행</h3>
-                <p>
-                    한 학기 동안 주어진 다양한 미션을
-                    조원들과 함께 수행합니다.
-                    미션을 완수하는 과정에서 협동심을 기르고
-                    학우들과 특별한 추억을 쌓을 수 있습니다.
-                </p>
-            </article>
+                <article>
+                    <h3>조별 미션 수행</h3>
+                    <p>
+                        한 학기 동안 주어진 다양한 미션을
+                        조원들과 함께 수행합니다.
+                        미션을 완수하는 과정에서 협동심을 기르고
+                        학우들과 특별한 추억을 쌓을 수 있습니다.
+                    </p>
+                </article>
 
-          <article style="margin-bottom: 20px;">
-                <h3>3. 우수 활동 팀 시상</h3>
-                <p>
-                    한 학기 동안 적극적으로 활동하고
-                    많은 미션을 완수한 팀에게는 상품이 지급됩니다.
-                    이를 통해 조원들의 적극적인 참여를 유도하고
-                    활동의 즐거움을 더합니다.
-                </p>
-            </article>
+                <article>
+                    <h3>우수 활동 팀 시상</h3>
+                    <p>
+                        한 학기 동안 적극적으로 활동하고
+                        많은 미션을 완수한 팀에게는 상품이 지급됩니다.
+                        이를 통해 조원들의 적극적인 참여를 유도하고
+                        활동의 즐거움을 더합니다.
+                    </p>
+                </article>
+            </div>
         </section>
 
-        <p>
-            ※ 위 내용은 이전 학년도 행사를 바탕으로
-            작성되었으며, 조 구성, 미션 내용 및 상품 등은
-            매년 달라질 수 있습니다.
-        </p>
+        <!-- 미션 활동 예시 -->
+        <section>
+            <h2 class="section-title">미션 활동 예시</h2>
 
-        <hr>
-        <a href="../departmental-events.html">
-            ← 행사 목록으로 돌아가기
-        </a>
+            <p>
+                2026학년도 내일 바이오에서 사용된 조별 미션 활동
+                자료입니다. 미션은 난이도에 따라 구분되며,
+                조원들과 함께 다양한 활동을 수행합니다.
+            </p>
+
+            <div class="cards-2col">
+                <article>
+                    <figure>
+                        <img src="../../images/events/naeil-bio/naeil-bio1.jpeg"
+                             alt="내일 바이오 1레벨 미션 활동 자료"
+                             style="width: 100%; height: auto; object-fit: contain;">
+
+                        <figcaption class="photo-caption">
+                            1레벨 미션 활동 자료
+                        </figcaption>
+
+                        <p class="thumb-source">
+                            출처: 2026학년도 내일 바이오 조별 단체 채팅방
+                        </p>
+                    </figure>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="../../images/events/naeil-bio/naeil-bio2.png"
+                             alt="내일 바이오 2레벨 미션 활동 자료"
+                             style="width: 100%; height: auto; object-fit: contain;">
+
+                        <figcaption class="photo-caption">
+                            2레벨 미션 활동 자료
+                        </figcaption>
+
+                        <p class="thumb-source">
+                            출처: 2026학년도 내일 바이오 조별 단체 채팅방
+                        </p>
+                    </figure>
+                </article>
+            </div>
+        </section>
+
+        <!-- 행사 안내 사항 -->
+        <section>
+            <p>
+                ※ 본 페이지는 2026학년도 행사를 바탕으로 작성되었습니다.
+                2027학년도 행사의 세부 일정 및 프로그램은 변경될 수 있으므로
+                추후 학생회 공지를 참고해 주세요.
+            </p>
+        </section>
+
+        <!-- 행사 목록으로 돌아가기 -->
+        <div class="top-actions">
+            <a href="../departmental-events.html" class="back-btn">
+                ← 행사 목록으로 돌아가기
+            </a>
+        </div>
     </main>
+
+    <footer>
+        <p>한양대학교 ERICA 첨단융합대학</p>
+    </footer>
 </body>
 </html>

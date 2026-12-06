@@ -8,17 +8,17 @@
 </head>
 <body class="home-body">
 
-  <!-- 1. 풀스크린 배경 슬라이더 + 고정 타이틀 히어로 -->
+  <!-- 1. 순수 CSS 풀스크린 배경 슬라이더 + 고정 타이틀 히어로 -->
   <header class="hero-slider-header">
-    <!-- 7장 자동 페이드 & 줌인 슬라이드 배경 -->
+    <!-- 7장 자동 페이드 & 줌인 슬라이드 배경 (CSS @keyframes) -->
     <div class="hero-slides" aria-hidden="true">
-      <div class="hero-slide active" style="background-image: url('images/hero_1.jpg');" data-credit="사진 1/7 · ERICA 호수공원 야경 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
-      <div class="hero-slide" style="background-image: url('images/hero_2.jpg');" data-credit="사진 2/7 · 본관과 사자상 전경 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
-      <div class="hero-slide" style="background-image: url('images/hero_3.jpg');" data-credit="사진 3/7 · ERICA 캠퍼스 및 자율주행 로봇 (출처: 한양대학교 ERICA 홍보실)"></div>
-      <div class="hero-slide" style="background-image: url('images/hero_4.jpg');" data-credit="사진 4/7 · 첨단융합대학 207동 (출처: 한양대학교 ERICA 첨단융합대학)"></div>
-      <div class="hero-slide" style="background-image: url('images/hero_5.jpg');" data-credit="사진 5/7 · 바이오데이터산업 전문인력양성사업 (출처: 한양대학교 ERICA 첨단융합대학)"></div>
-      <div class="hero-slide" style="background-image: url('images/hero_6.jpg');" data-credit="사진 6/7 · 한양대 ERICA 캠퍼스 전경 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
-      <div class="hero-slide" style="background-image: url('images/hero_7.jpg');" data-credit="사진 7/7 · 차세대반도체 클린룸 연구 (출처: 한양대학교 ERICA 공식 홈페이지)"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_1.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_2.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_3.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_4.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_5.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_6.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/hero_7.jpg');"></div>
     </div>
     <div class="hero-overlay"></div>
 
@@ -41,7 +41,7 @@
       <p>반도체 · 바이오신약 · 국방지능정보, 미래 산업을 여는 한양 ERICA의 융합 허브</p>
     </div>
 
-    <!-- 틀을 깬 대형 4대 메뉴 런처 독 (상단 작은 탭 대신 큼직한 카드형 내비게이션) -->
+    <!-- 대형 4대 메뉴 런처 독 -->
     <nav class="hero-dock-nav" aria-label="주요 메뉴 바로가기">
       <a href="index.html" class="dock-card active">
         <span class="dock-num">01</span>
@@ -67,20 +67,28 @@
         </div>
         <span class="dock-arrow">→</span>
       </a>
-      <a href="pages/building.html" class="dock-card">
+     <a href="pages/building.html" class="dock-card">
         <span class="dock-num">04</span>
         <div class="dock-info">
           <strong>건물 안내</strong>
-          <span>207동 강의실 · 연구실 · 편의시설</span>
+          <span>강의실 · 연구실 · 편의시설</span>
         </div>
         <span class="dock-arrow">→</span>
       </a>
     </nav>
 
-    <!-- 슬라이드 인디케이터 & 현재 사진 출처 표기 -->
+    <!-- 순수 CSS 연동 인디케이터 & 사진 출처 표기 -->
     <div class="hero-bottom-bar">
-      <div class="slide-dots" id="slideDots" aria-label="슬라이드 선택"></div>
-      <p class="slide-credit" id="slideCredit">사진 1/7 · ERICA 호수공원 야경 (출처: 한양대학교 ERICA 공식 홈페이지)</p>
+      <div class="slide-dots" aria-hidden="true">
+        <span class="slide-dot"></span>
+        <span class="slide-dot"></span>
+        <span class="slide-dot"></span>
+        <span class="slide-dot"></span>
+        <span class="slide-dot"></span>
+        <span class="slide-dot"></span>
+        <span class="slide-dot"></span>
+      </div>
+      <p class="slide-credit">배경 사진 출처: 한양대학교 ERICA 공식 홈페이지 · 홍보실 · 첨단융합대학</p>
     </div>
   </header>
 
@@ -140,9 +148,9 @@
 
       <!-- 우측 하단 카드: 건물 안내 -->
       <a href="pages/building.html" class="bento-card bento-link-card navy-accent">
-        <span class="bento-tag">FACILITIES · 207동</span>
-        <h3>첨단융합대학 건물 안내</h3>
-        <p>제1과학기술관(207동) 층별 강의실, 교수 연구실, 학생 휴게 라운지 및 캠퍼스 내 위치 안내입니다.</p>
+        <span class="bento-tag">FACILITIES</span>
+        <h3>캠퍼스 주요 건물 안내</h3>
+        <p>제1,2과학기술관 및 학생복지관, 학술정보관 안내입니다.</p>
         <span class="bento-footer-btn">건물 가이드 열기 →</span>
       </a>
     </div>
@@ -153,51 +161,5 @@
     <p><strong>03조 첨단융합대학 소개 프로젝트</strong> &nbsp;|&nbsp; 한양대학교 ERICA 첨단융합대학</p>
     <p class="credit">캐릭터 마크 및 슬로건 출처: 한양대학교 공식 UI (hanyang.ac.kr)</p>
   </footer>
-
-  <script>
-    (function () {
-      const slides = document.querySelectorAll('.hero-slide');
-      const creditEl = document.getElementById('slideCredit');
-      const dotsContainer = document.getElementById('slideDots');
-      let current = 0;
-      let timer;
-
-      slides.forEach((_, idx) => {
-        const dot = document.createElement('button');
-        dot.type = 'button';
-        dot.className = idx === 0 ? 'slide-dot active' : 'slide-dot';
-        dot.setAttribute('aria-label', `${idx + 1}번 사진 보기`);
-        dot.addEventListener('click', () => {
-          goToSlide(idx);
-          resetTimer();
-        });
-        dotsContainer.appendChild(dot);
-      });
-
-      const dots = document.querySelectorAll('.slide-dot');
-
-      function goToSlide(index) {
-        const next = (index + slides.length) % slides.length;
-        if (next === current) return;
-
-        slides.forEach(s => s.classList.remove('prev'));
-        slides[current].classList.remove('active');
-        slides[current].classList.add('prev');
-        dots[current].classList.remove('active');
-
-        current = next;
-        slides[current].classList.add('active');
-        dots[current].classList.add('active');
-        creditEl.textContent = slides[current].dataset.credit;
-      }
-
-      function resetTimer() {
-        clearInterval(timer);
-        timer = setInterval(() => goToSlide(current + 1), 3200);
-      }
-
-      resetTimer();
-    })();
-  </script>
 </body>
 </html>

@@ -503,6 +503,7 @@ footer {
     font-size: 0.86rem;
   }
 }
+
 /* =========================================================
    메인 홈(index.html) 전용 풀스크린 슬라이더 & 벤토 그리드
    ========================================================= */
@@ -529,37 +530,43 @@ footer {
 .hero-slide {
   position: absolute;
   inset: 0;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transform: scale(1.06);
-  transition: opacity 1.3s ease-in-out, transform 6s ease-out;
-}
-
-.hero-slide {
-  position: absolute;
-  inset: 0;
   z-index: 0;
   background-size: cover;
   background-position: center;
   opacity: 0;
-  transform: scale(1.04);
-  transition: opacity 0.55s ease-in-out, transform 3.8s ease-out;
+  transform: scale(1.06);
+  animation: heroCrossFade 22.4s infinite ease-in-out;
   pointer-events: none;
 }
 
-/* 직전 사진: 새 사진이 완전히 덮을 때까지 뒤에서 버텨서 빈틈 방지 */
-.hero-slide.prev {
-  opacity: 1;
-  z-index: 1;
-  transform: scale(1);
-}
+.hero-slide:nth-child(1) { animation-delay: 0s; }
+.hero-slide:nth-child(2) { animation-delay: 3.2s; }
+.hero-slide:nth-child(3) { animation-delay: 6.4s; }
+.hero-slide:nth-child(4) { animation-delay: 9.6s; }
+.hero-slide:nth-child(5) { animation-delay: 12.8s; }
+.hero-slide:nth-child(6) { animation-delay: 16s; }
+.hero-slide:nth-child(7) { animation-delay: 19.2s; }
 
-/* 현재 사진: 맨 위에서 0.55초 만에 선명하게 등장 */
-.hero-slide.active {
-  opacity: 1;
-  z-index: 2;
-  transform: scale(1);
+@keyframes heroCrossFade {
+  0% {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+  3% {
+    opacity: 1;
+  }
+  14.3% {
+    opacity: 1;
+    transform: scale(1.01);
+  }
+  17.3% {
+    opacity: 0;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
 }
 
 .hero-overlay {
@@ -759,18 +766,31 @@ footer {
 }
 
 .slide-dot {
-  width: 26px;
+  display: inline-block;
+  width: 24px;
   height: 6px;
   border-radius: 999px;
-  border: none;
   background: rgba(255, 255, 255, 0.35);
-  cursor: pointer;
-  transition: all 0.3s ease;
+  animation: dotPulse 22.4s infinite ease-in-out;
 }
 
-.slide-dot.active {
-  width: 44px;
-  background: #FFFFFF;
+.slide-dot:nth-child(1) { animation-delay: 0s; }
+.slide-dot:nth-child(2) { animation-delay: 3.2s; }
+.slide-dot:nth-child(3) { animation-delay: 6.4s; }
+.slide-dot:nth-child(4) { animation-delay: 9.6s; }
+.slide-dot:nth-child(5) { animation-delay: 12.8s; }
+.slide-dot:nth-child(6) { animation-delay: 16s; }
+.slide-dot:nth-child(7) { animation-delay: 19.2s; }
+
+@keyframes dotPulse {
+  0%, 17.3%, 100% {
+    width: 24px;
+    background: rgba(255, 255, 255, 0.35);
+  }
+  2%, 14.3% {
+    width: 44px;
+    background: #FFFFFF;
+  }
 }
 
 .slide-credit {
@@ -970,6 +990,7 @@ footer .credit {
     height: 30px;
   }
 }
+
 /* =========================================================
    팀원 추가 파트: 건물 안내 서브 내비게이션 & 2x2 카드 레이아웃
    ========================================================= */

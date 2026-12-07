@@ -14,7 +14,7 @@ body {
   word-break: keep-all;
 }
 
-/* 상단 남색 헤더 - 여백 및 반응형 안정화 */
+
 header {
   background: linear-gradient(135deg, #0E4A84 0%, #1D2475 100%);
   color: #FFFFFF;
@@ -50,7 +50,7 @@ header p {
   margin: 0 auto 24px;
 }
 
-/* 상단 메인 내비게이션 */
+
 nav {
   display: flex;
   justify-content: center;
@@ -89,14 +89,14 @@ nav a.nav-active {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
-/* 메인 컨테이너 */
+
 main {
   max-width: 1120px;
   margin: 28px auto 60px;
   padding: 0 20px;
 }
 
-/* 현재 위치 표시 (브레드크럼) */
+
 .breadcrumb {
   display: flex;
   align-items: center;
@@ -127,7 +127,7 @@ main {
   font-weight: 800;
 }
 
-/* 학과 내부 전환 탭 */
+
 .sub-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -158,7 +158,7 @@ main {
   color: #FFFFFF;
 }
 
-/* 섹션 박스 및 직관적인 아이콘 마크 제목 */
+
 section {
   background-color: #FFFFFF;
   border-radius: 16px;
@@ -197,7 +197,7 @@ section {
   height: 20px;
 }
 
-/* 3열 카드 그리드 - 높이 및 하단 버튼 완벽 일렬 정렬 */
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -266,7 +266,7 @@ section {
   color: #475569;
 }
 
-/* 카드 하단 영역 (배지 + 버튼을 항상 바닥에 일렬 고정) */
+
 .card-footer {
   margin-top: auto;
   padding-top: 16px;
@@ -312,7 +312,7 @@ section {
   background-color: #1D2475;
 }
 
-/* 사진 갤러리 (3장씩 배치 + 출처 캡션) */
+
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -370,7 +370,7 @@ section {
   margin-bottom: 2px;
 }
 
-/* 표 스타일 및 연구실 방문 버튼화 */
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -412,7 +412,7 @@ tbody tr:hover {
   background-color: #F8FAFC;
 }
 
-/* 연구실 방문 버튼 (파란 기본 밑줄 제거) */
+
 .table-btn {
   display: inline-flex;
   align-items: center;
@@ -435,7 +435,7 @@ tbody tr:hover {
   border-color: #0E4A84;
 }
 
-/* 학년별 이수과목 아코디언 (<details>) */
+
 details {
   border: 1px solid #CBD5E1;
   border-radius: 10px;
@@ -482,7 +482,7 @@ details table {
   margin-top: 0;
 }
 
-/* 하단 푸터 */
+
 footer {
   background-color: #1E293B;
   color: #CBD5E1;
@@ -593,7 +593,7 @@ footer {
   margin-right: auto;
 }
 
-/* 상단 로고 & 슬로건 바 */
+
 .hero-topbar {
   display: flex;
   align-items: center;
@@ -640,7 +640,7 @@ footer {
   opacity: 0.92;
 }
 
-/* 중앙 고정 메인 타이틀 */
+
 .hero-center-title {
   text-align: center;
   padding: 44px 12px 36px;
@@ -677,7 +677,7 @@ footer {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
-/* 틀을 깬 대형 4대 메뉴 런처 독 */
+
 .hero-dock-nav {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -748,7 +748,7 @@ footer {
   font-weight: 800;
 }
 
-/* 슬라이드 점 버튼 & 사진 출처 바 */
+
 .hero-bottom-bar {
   display: flex;
   align-items: center;
@@ -799,7 +799,7 @@ footer {
   margin: 0;
 }
 
-/* 메인 본문 벤토 그리드 */
+
 .home-main {
   max-width: 1160px;
   margin: 44px auto 70px;
@@ -1027,7 +1027,7 @@ nav.sub-nav a[aria-current="page"] {
   color: #FFFFFF;
 }
 
-/* 건물 상세 페이지 상·하단 이동 버튼 */
+
 .top-actions {
   margin-bottom: 16px;
 }
@@ -1058,7 +1058,7 @@ nav.sub-nav a[aria-current="page"] {
   transform: translateY(-2px);
 }
 
-/* 건물 안내 2x2 카드 레이아웃 및 자세히 보기 버튼 */
+
 .cards-2col {
   display: flex;
   flex-wrap: wrap;
@@ -1138,7 +1138,7 @@ nav.sub-nav a[aria-current="page"] {
     flex-basis: 100%;
   }
 }
-/* 모바일 화면에서 표가 화면 밖으로 넘치지 않도록 가로 스크롤 허용 */
+
 @media (max-width: 768px) {
   table {
     display: block;
